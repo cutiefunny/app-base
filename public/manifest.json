@@ -1,7 +1,7 @@
 {
-    "name": "app-base",
-    "short_name": "app-base",
-    "description": "base for all apps",
+    "name": "근육고양이잡화점",
+    "short_name": "근육고양이잡화점",
+    "description": "근육고양이잡화점",
     "orientation": "portrait",
     "start_url": "/",
     "display": "standalone",

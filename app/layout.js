@@ -1,19 +1,18 @@
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
 export const metadata = {
-  applicationName: "app-base",
+  applicationName: "근육고양이잡화점",
   title: {
-    default: "app-base",
-    template: "app-base",
+    default: "근육고양이잡화점",
+    template: "근육고양이잡화점",
   },
-  description: "base for all apps",
-  keywords: ["app-base"],
+  description: "근육고양이잡화점",
+  keywords: ["근육고양이잡화점"],
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: "app-base",
+    title: "근육고양이잡화점",
     // startUpImage: [],
   },
   formatDetection: {
@@ -21,12 +20,12 @@ export const metadata = {
   },
   openGraph: {
     type: "website",
-    siteName: "app-base",
+    siteName: "근육고양이잡화점",
     title: {
-      default: "app-base",
-      template: "app-base",
+      default: "근육고양이잡화점",
+      template: "근육고양이잡화점",
     },
-    description: "base for all apps",
+    description: "근육고양이잡화점",
   }
 };
 
@@ -35,6 +34,7 @@ export const viewport = {
   initialScale: 1,
   maximumScale: 1,
   themeColor: "#FFFFFF",
+  standalone: true
 };
 
 export default function RootLayout({ children }) {
